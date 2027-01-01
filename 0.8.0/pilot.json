@@ -1,0 +1,54 @@
+[
+  {
+    "stage": 1,
+    "sameMiddle": false,
+    "sameItems": true,
+    "budget": 4,
+    "moves": null,
+    "seen": 102
+  },
+  {
+    "stage": 2,
+    "sameMiddle": true,
+    "sameItems": true,
+    "budget": 5,
+    "moves": 1,
+    "price": 295,
+    "path": [
+      [
+        "swap",
+        0,
+        1
+      ],
+      [
+        "serve",
+        1
+      ],
+      [
+        "serve",
+        0
+      ],
+      [
+        "serve",
+        0
+      ]
+    ],
+    "seen": 44
+  },
+  {
+    "stage": 3,
+    "sameMiddle": false,
+    "sameItems": true,
+    "budget": 7,
+    "moves": null,
+    "seen": 104
+  },
+  {
+    "stage": 4,
+    "sameMiddle": false,
+    "sameItems": true,
+    "budget": 9,
+    "moves": null,
+    "seen": 66
+  }
+]
