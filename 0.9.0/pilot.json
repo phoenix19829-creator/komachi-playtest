@@ -1,0 +1,150 @@
+[
+  {
+    "stage": 1,
+    "sameMiddle": true,
+    "sameItems": true,
+    "budget": 1,
+    "moves": 1,
+    "price": 295,
+    "path": [
+      [
+        "serve",
+        0
+      ],
+      [
+        "flip",
+        0
+      ],
+      [
+        "serve",
+        0
+      ],
+      [
+        "serve",
+        0
+      ]
+    ],
+    "seen": 49
+  },
+  {
+    "stage": 2,
+    "sameMiddle": true,
+    "sameItems": true,
+    "budget": 2,
+    "moves": 2,
+    "price": 290,
+    "path": [
+      [
+        "serve",
+        0
+      ],
+      [
+        "swap",
+        0,
+        1
+      ],
+      [
+        "flip",
+        0
+      ],
+      [
+        "serve",
+        0
+      ],
+      [
+        "serve",
+        0
+      ]
+    ],
+    "seen": 55
+  },
+  {
+    "stage": 3,
+    "sameMiddle": true,
+    "sameItems": true,
+    "budget": 4,
+    "moves": 4,
+    "price": 280,
+    "path": [
+      [
+        "serve",
+        0
+      ],
+      [
+        "flip",
+        0
+      ],
+      [
+        "swap",
+        0,
+        1
+      ],
+      [
+        "flip",
+        0
+      ],
+      [
+        "serve",
+        0
+      ],
+      [
+        "flip",
+        0
+      ],
+      [
+        "serve",
+        0
+      ]
+    ],
+    "seen": 103
+  },
+  {
+    "stage": 4,
+    "sameMiddle": true,
+    "sameItems": true,
+    "budget": 6,
+    "moves": 6,
+    "price": 270,
+    "path": [
+      [
+        "flip",
+        0
+      ],
+      [
+        "serve",
+        0
+      ],
+      [
+        "flip",
+        0
+      ],
+      [
+        "swap",
+        0,
+        1
+      ],
+      [
+        "flip",
+        0
+      ],
+      [
+        "flip",
+        1
+      ],
+      [
+        "swap",
+        0,
+        1
+      ],
+      [
+        "serve",
+        0
+      ],
+      [
+        "serve",
+        0
+      ]
+    ],
+    "seen": 75
+  }
+]
