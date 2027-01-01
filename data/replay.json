@@ -1,0 +1,2897 @@
+{
+  "chrome": "159.0.8154.108",
+  "playwright": "1.62.1",
+  "node": "v24.19.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "width": 1366,
+      "height": 768,
+      "touch": false,
+      "events": [
+        {
+          "tag": "how",
+          "sel": "#how",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "manual",
+          "excess": 0
+        },
+        {
+          "tag": "back",
+          "sel": "[data-close=\"manual\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "wrong-first",
+          "sel": "[data-act=\"serve\"][data-at=\"2\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 1,
+          "score": -10,
+          "held": null,
+          "message": "这串口味没对上。请从左边开始核对，扣 10 分。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "recover",
+          "sel": "#undo",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "已经撤销，团子和分数都回到上一步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "arm",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "cancel",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "已取消换头，没有用掉步数。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "hint",
+          "sel": "#hint",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "可以直接递出第一盘。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "reverse-test",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "open-reset",
+          "sel": "#again",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "keep",
+          "sel": "[data-close=\"restart\"]",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "open-reset",
+          "sel": "#again",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "reset",
+          "sel": "#confirm",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "120",
+            "201"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "021",
+            "201"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、抹茶、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "201"
+          ],
+          "done": 2,
+          "moves": 1,
+          "wrong": 0,
+          "score": 195,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [],
+          "done": 3,
+          "moves": 1,
+          "wrong": 0,
+          "score": 295,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这一回，试试把两盘最左边的口味互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "symmetric",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这串两头一样，翻面不会变，不计步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "202",
+            "110"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘和第三盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "202",
+            "110"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": "1",
+          "message": "已选第二盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "102",
+            "210"
+          ],
+          "done": 0,
+          "moves": 2,
+          "wrong": 0,
+          "score": -10,
+          "held": null,
+          "message": "第二盘和第三盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "#again",
+          "stage": 2,
+          "rows": [
+            "001",
+            "102",
+            "210"
+          ],
+          "done": 0,
+          "moves": 2,
+          "wrong": 0,
+          "score": -10,
+          "held": null,
+          "message": "第二盘和第三盘的左端已互换。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "#confirm",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这一回，试试把两盘最左边的口味互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "202",
+            "010"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "202",
+            "010"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 2,
+          "rows": [
+            "002",
+            "210"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "200",
+            "210"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "210"
+          ],
+          "done": 2,
+          "moves": 2,
+          "wrong": 0,
+          "score": 190,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [],
+          "done": 3,
+          "moves": 2,
+          "wrong": 0,
+          "score": 290,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 3,
+          "rows": [
+            "002",
+            "110",
+            "221"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "先看中间那颗。它决定了上桌的是哪盘。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "110",
+            "221"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "011",
+            "221"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、米白、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "011",
+            "221"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 3,
+          "rows": [
+            "211",
+            "021"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "112",
+            "021"
+          ],
+          "done": 1,
+          "moves": 3,
+          "wrong": 0,
+          "score": 85,
+          "held": null,
+          "message": "第一盘已经翻面。现在是米白、米白、抹茶。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "021"
+          ],
+          "done": 2,
+          "moves": 3,
+          "wrong": 0,
+          "score": 185,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "120"
+          ],
+          "done": 2,
+          "moves": 4,
+          "wrong": 0,
+          "score": 180,
+          "held": null,
+          "message": "第一盘已经翻面。现在是米白、抹茶、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [],
+          "done": 3,
+          "moves": 4,
+          "wrong": 0,
+          "score": 280,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "最后一晚，六步以内能拿到金铃。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "equal-end",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "两颗口味相同，托盘没变，不计步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "200",
+            "121"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "002",
+            "121"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、樱花、抹茶。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "002",
+            "121"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "021"
+          ],
+          "done": 1,
+          "moves": 3,
+          "wrong": 0,
+          "score": 85,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "021"
+          ],
+          "done": 1,
+          "moves": 4,
+          "wrong": 0,
+          "score": 80,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "120"
+          ],
+          "done": 1,
+          "moves": 5,
+          "wrong": 0,
+          "score": 75,
+          "held": null,
+          "message": "第二盘已经翻面。现在是米白、抹茶、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "120"
+          ],
+          "done": 1,
+          "moves": 5,
+          "wrong": 0,
+          "score": 75,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "101",
+            "220"
+          ],
+          "done": 1,
+          "moves": 6,
+          "wrong": 0,
+          "score": 70,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "220"
+          ],
+          "done": 2,
+          "moves": 6,
+          "wrong": 0,
+          "score": 170,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [],
+          "done": 3,
+          "moves": 6,
+          "wrong": 0,
+          "score": 270,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        }
+      ],
+      "results": [
+        {
+          "stage": 1,
+          "moves": 1,
+          "score": 295,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 2,
+          "moves": 2,
+          "score": 290,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 3,
+          "moves": 4,
+          "score": 280,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 4,
+          "moves": 6,
+          "score": 270,
+          "summary": "四晚共送出 12 串，合计 1135 分。河畔灯笼亮起，明天再见。"
+        }
+      ],
+      "errors": [],
+      "outside": 0,
+      "overflow": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "events": [
+        {
+          "tag": "how",
+          "sel": "#how",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "manual",
+          "excess": 0
+        },
+        {
+          "tag": "back",
+          "sel": "[data-close=\"manual\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "wrong-first",
+          "sel": "[data-act=\"serve\"][data-at=\"2\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 1,
+          "score": -10,
+          "held": null,
+          "message": "这串口味没对上。请从左边开始核对，扣 10 分。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "recover",
+          "sel": "#undo",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "已经撤销，团子和分数都回到上一步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "arm",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "cancel",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "已取消换头，没有用掉步数。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "hint",
+          "sel": "#hint",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "可以直接递出第一盘。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "reverse-test",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "open-reset",
+          "sel": "#again",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "keep",
+          "sel": "[data-close=\"restart\"]",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "open-reset",
+          "sel": "#again",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "reset",
+          "sel": "#confirm",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "120",
+            "201"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "021",
+            "201"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、抹茶、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "201"
+          ],
+          "done": 2,
+          "moves": 1,
+          "wrong": 0,
+          "score": 195,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [],
+          "done": 3,
+          "moves": 1,
+          "wrong": 0,
+          "score": 295,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这一回，试试把两盘最左边的口味互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "symmetric",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这串两头一样，翻面不会变，不计步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "202",
+            "110"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘和第三盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "202",
+            "110"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": "1",
+          "message": "已选第二盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "102",
+            "210"
+          ],
+          "done": 0,
+          "moves": 2,
+          "wrong": 0,
+          "score": -10,
+          "held": null,
+          "message": "第二盘和第三盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "#again",
+          "stage": 2,
+          "rows": [
+            "001",
+            "102",
+            "210"
+          ],
+          "done": 0,
+          "moves": 2,
+          "wrong": 0,
+          "score": -10,
+          "held": null,
+          "message": "第二盘和第三盘的左端已互换。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "#confirm",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这一回，试试把两盘最左边的口味互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "202",
+            "010"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "202",
+            "010"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 2,
+          "rows": [
+            "002",
+            "210"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "200",
+            "210"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "210"
+          ],
+          "done": 2,
+          "moves": 2,
+          "wrong": 0,
+          "score": 190,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [],
+          "done": 3,
+          "moves": 2,
+          "wrong": 0,
+          "score": 290,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 3,
+          "rows": [
+            "002",
+            "110",
+            "221"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "先看中间那颗。它决定了上桌的是哪盘。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "110",
+            "221"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "011",
+            "221"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、米白、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "011",
+            "221"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 3,
+          "rows": [
+            "211",
+            "021"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "112",
+            "021"
+          ],
+          "done": 1,
+          "moves": 3,
+          "wrong": 0,
+          "score": 85,
+          "held": null,
+          "message": "第一盘已经翻面。现在是米白、米白、抹茶。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "021"
+          ],
+          "done": 2,
+          "moves": 3,
+          "wrong": 0,
+          "score": 185,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "120"
+          ],
+          "done": 2,
+          "moves": 4,
+          "wrong": 0,
+          "score": 180,
+          "held": null,
+          "message": "第一盘已经翻面。现在是米白、抹茶、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [],
+          "done": 3,
+          "moves": 4,
+          "wrong": 0,
+          "score": 280,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "最后一晚，六步以内能拿到金铃。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "equal-end",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "两颗口味相同，托盘没变，不计步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "200",
+            "121"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "002",
+            "121"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、樱花、抹茶。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "002",
+            "121"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "021"
+          ],
+          "done": 1,
+          "moves": 3,
+          "wrong": 0,
+          "score": 85,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "021"
+          ],
+          "done": 1,
+          "moves": 4,
+          "wrong": 0,
+          "score": 80,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "120"
+          ],
+          "done": 1,
+          "moves": 5,
+          "wrong": 0,
+          "score": 75,
+          "held": null,
+          "message": "第二盘已经翻面。现在是米白、抹茶、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "120"
+          ],
+          "done": 1,
+          "moves": 5,
+          "wrong": 0,
+          "score": 75,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "101",
+            "220"
+          ],
+          "done": 1,
+          "moves": 6,
+          "wrong": 0,
+          "score": 70,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "220"
+          ],
+          "done": 2,
+          "moves": 6,
+          "wrong": 0,
+          "score": 170,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [],
+          "done": 3,
+          "moves": 6,
+          "wrong": 0,
+          "score": 270,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        }
+      ],
+      "results": [
+        {
+          "stage": 1,
+          "moves": 1,
+          "score": 295,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 2,
+          "moves": 2,
+          "score": 290,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 3,
+          "moves": 4,
+          "score": 280,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 4,
+          "moves": 6,
+          "score": 270,
+          "summary": "四晚共送出 12 串，合计 1135 分。河畔灯笼亮起，明天再见。"
+        }
+      ],
+      "errors": [],
+      "outside": 0,
+      "overflow": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "touch": true,
+      "events": [
+        {
+          "tag": "how",
+          "sel": "#how",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "manual",
+          "excess": 0
+        },
+        {
+          "tag": "back",
+          "sel": "[data-close=\"manual\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "wrong-first",
+          "sel": "[data-act=\"serve\"][data-at=\"2\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 1,
+          "score": -10,
+          "held": null,
+          "message": "这串口味没对上。请从左边开始核对，扣 10 分。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "recover",
+          "sel": "#undo",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "已经撤销，团子和分数都回到上一步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "arm",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "cancel",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "已取消换头，没有用掉步数。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "hint",
+          "sel": "#hint",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "可以直接递出第一盘。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "reverse-test",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "open-reset",
+          "sel": "#again",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "keep",
+          "sel": "[data-close=\"restart\"]",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "open-reset",
+          "sel": "#again",
+          "stage": 1,
+          "rows": [
+            "210",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、米白、樱花。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "reset",
+          "sel": "#confirm",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "120",
+            "201"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "021",
+            "201"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、抹茶、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [
+            "201"
+          ],
+          "done": 2,
+          "moves": 1,
+          "wrong": 0,
+          "score": 195,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 1,
+          "rows": [],
+          "done": 3,
+          "moves": 1,
+          "wrong": 0,
+          "score": 295,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这一回，试试把两盘最左边的口味互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "symmetric",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这串两头一样，翻面不会变，不计步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "202",
+            "110"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘和第三盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "202",
+            "110"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": "1",
+          "message": "已选第二盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 2,
+          "rows": [
+            "001",
+            "102",
+            "210"
+          ],
+          "done": 0,
+          "moves": 2,
+          "wrong": 0,
+          "score": -10,
+          "held": null,
+          "message": "第二盘和第三盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "#again",
+          "stage": 2,
+          "rows": [
+            "001",
+            "102",
+            "210"
+          ],
+          "done": 0,
+          "moves": 2,
+          "wrong": 0,
+          "score": -10,
+          "held": null,
+          "message": "第二盘和第三盘的左端已互换。",
+          "modal": "restart",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "#confirm",
+          "stage": 2,
+          "rows": [
+            "101",
+            "202",
+            "010"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "这一回，试试把两盘最左边的口味互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "202",
+            "010"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "202",
+            "010"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 2,
+          "rows": [
+            "002",
+            "210"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "200",
+            "210"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [
+            "210"
+          ],
+          "done": 2,
+          "moves": 2,
+          "wrong": 0,
+          "score": 190,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 2,
+          "rows": [],
+          "done": 3,
+          "moves": 2,
+          "wrong": 0,
+          "score": 290,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 3,
+          "rows": [
+            "002",
+            "110",
+            "221"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "先看中间那颗。它决定了上桌的是哪盘。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "110",
+            "221"
+          ],
+          "done": 1,
+          "moves": 0,
+          "wrong": 0,
+          "score": 100,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "011",
+            "221"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、米白、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "011",
+            "221"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 3,
+          "rows": [
+            "211",
+            "021"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "112",
+            "021"
+          ],
+          "done": 1,
+          "moves": 3,
+          "wrong": 0,
+          "score": 85,
+          "held": null,
+          "message": "第一盘已经翻面。现在是米白、米白、抹茶。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "021"
+          ],
+          "done": 2,
+          "moves": 3,
+          "wrong": 0,
+          "score": 185,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [
+            "120"
+          ],
+          "done": 2,
+          "moves": 4,
+          "wrong": 0,
+          "score": 180,
+          "held": null,
+          "message": "第一盘已经翻面。现在是米白、抹茶、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 3,
+          "rows": [],
+          "done": 3,
+          "moves": 4,
+          "wrong": 0,
+          "score": 280,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "最后一晚，六步以内能拿到金铃。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "equal-end",
+          "sel": "[data-act=\"swap\"][data-at=\"2\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "两颗口味相同，托盘没变，不计步。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "200",
+            "121"
+          ],
+          "done": 0,
+          "moves": 1,
+          "wrong": 0,
+          "score": -5,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "200",
+            "121"
+          ],
+          "done": 1,
+          "moves": 1,
+          "wrong": 0,
+          "score": 95,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "002",
+            "121"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": null,
+          "message": "第一盘已经翻面。现在是樱花、樱花、抹茶。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "002",
+            "121"
+          ],
+          "done": 1,
+          "moves": 2,
+          "wrong": 0,
+          "score": 90,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "102",
+            "021"
+          ],
+          "done": 1,
+          "moves": 3,
+          "wrong": 0,
+          "score": 85,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "021"
+          ],
+          "done": 1,
+          "moves": 4,
+          "wrong": 0,
+          "score": 80,
+          "held": null,
+          "message": "第一盘已经翻面。现在是抹茶、樱花、米白。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"flip\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "120"
+          ],
+          "done": 1,
+          "moves": 5,
+          "wrong": 0,
+          "score": 75,
+          "held": null,
+          "message": "第二盘已经翻面。现在是米白、抹茶、樱花。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "201",
+            "120"
+          ],
+          "done": 1,
+          "moves": 5,
+          "wrong": 0,
+          "score": 75,
+          "held": "0",
+          "message": "已选第一盘。点另一盘的“换到这”。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"swap\"][data-at=\"1\"]",
+          "stage": 4,
+          "rows": [
+            "101",
+            "220"
+          ],
+          "done": 1,
+          "moves": 6,
+          "wrong": 0,
+          "score": 70,
+          "held": null,
+          "message": "第一盘和第二盘的左端已互换。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [
+            "220"
+          ],
+          "done": 2,
+          "moves": 6,
+          "wrong": 0,
+          "score": 170,
+          "held": null,
+          "message": "刚好是客人点的那串！请看下一张小票。",
+          "modal": "",
+          "excess": 0
+        },
+        {
+          "tag": "route",
+          "sel": "[data-act=\"serve\"][data-at=\"0\"]",
+          "stage": 4,
+          "rows": [],
+          "done": 3,
+          "moves": 6,
+          "wrong": 0,
+          "score": 270,
+          "held": null,
+          "message": "今天的团子都已送到。",
+          "modal": "bill",
+          "excess": 0
+        },
+        {
+          "tag": "advance",
+          "sel": "#next",
+          "stage": 1,
+          "rows": [
+            "012",
+            "120",
+            "201"
+          ],
+          "done": 0,
+          "moves": 0,
+          "wrong": 0,
+          "score": 0,
+          "held": null,
+          "message": "第一串已经备好。选对托盘，递给客人吧！",
+          "modal": "",
+          "excess": 0
+        }
+      ],
+      "results": [
+        {
+          "stage": 1,
+          "moves": 1,
+          "score": 295,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 2,
+          "moves": 2,
+          "score": 290,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 3,
+          "moves": 4,
+          "score": 280,
+          "summary": "三位客人都吃到了想要的口味。明晚试试新的搭配。"
+        },
+        {
+          "stage": 4,
+          "moves": 6,
+          "score": 270,
+          "summary": "四晚共送出 12 串，合计 1135 分。河畔灯笼亮起，明天再见。"
+        }
+      ],
+      "errors": [],
+      "outside": 0,
+      "overflow": 0
+    }
+  ]
+}
